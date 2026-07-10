@@ -1,0 +1,33 @@
+# Ignore environment files
+.env
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore pytest cache
+.pytest_cache/
+
+# Ignore virtual environments
+venv/
+.env/
+*.venv/
+
+# Ignore logs
+*.log
+
+# Ignore data files (optional, if large or sensitive)
+data/
+
+# Ignore configs (optional, if they contain secrets)
+configs/
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE/editor settings
+.vscode/
+.idea/
